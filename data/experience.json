@@ -4,6 +4,7 @@
     {
       "pid": "1337",
       "company": "Global Technology Solutions, United States",
+      "logo": "assets/img/logos/gts.png",
       "title": "Data Scientist – AI",
       "location": "",
       "startDate": "Jan 2025",
@@ -27,6 +28,7 @@
     {
       "pid": "1237",
       "company": "Global Technology Solutions, United States",
+      "logo": "assets/img/logos/gts.png",
       "title": "AI Data Engineer Intern",
       "location": "",
       "startDate": "Jan 2024",
@@ -51,6 +53,7 @@
     {
       "pid": "1137",
       "company": "VahVah, India",
+      "logo": "assets/img/logos/vahvah.png",
       "title": "Business Analyst",
       "location": "",
       "startDate": "Jun 2022",

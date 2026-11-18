@@ -378,6 +378,7 @@
       return '<div class="experience-card">' +
         '<div class="exp-header">' +
           '<div class="exp-header-left">' +
+            (pos.logo ? '<span class="exp-logo"><img src="' + esc(pos.logo) + '" alt="' + esc(pos.company.split(',')[0]) + ' logo" loading="lazy" decoding="async"></span>' : '') +
             '<span class="exp-company">' + esc(pos.company) + '</span>' +
             (statusLabel ? '<span class="exp-status running">' + statusLabel + '</span>' : '') +
           '</div>' +
