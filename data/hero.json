@@ -7,10 +7,10 @@
   "name": "Vamsee Krishna Kotha",
   "tagline": "Available for work",
   "roles": [
+    "AI Engineer",
     "Data Scientist – AI",
-    "Agentic AI Engineer",
-    "RAG & LLM Systems",
-    "MLOps"
+    "Agentic AI & RAG Systems",
+    "LLM Evaluation"
   ],
   "bootSequence": [
     "[OK] Loading kernel modules...",
@@ -26,7 +26,7 @@
     "Google ADK",
     "RAG",
     "MCP",
-    "MLOps"
+    "A2A"
   ],
   "socialLinks": [
     {
@@ -41,13 +41,13 @@
     },
     {
       "label": "Email",
-      "url": "mailto:vamseekrishna9201@gmail.com",
+      "url": "mailto:vamseekrishnakotha2@gmail.com",
       "icon": "email"
     }
   ],
   "resumeUrl": "",
   "stats": {
-    "experience": "3+ years",
-    "projects": 9
+    "experience": "4+ years",
+    "projects": 13
   }
 }

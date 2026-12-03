@@ -1,23 +1,23 @@
 {
   "heading": "$ cat about.md",
   "bio": [
-    "I build agentic AI systems for enterprise customers. At Global Technology Solutions I have shipped 5+ multi-agent solutions with LangGraph and Google ADK, connected to company data and tools through MCP and the A2A protocol.",
-    "Before that I built RAG chatbots on AWS Bedrock and Google Vertex AI, including a vector store on S3 that cut vector database costs by 90%.",
-    "The projects below cover ML operations, forecasting, fraud detection, security and data engineering."
+    "I'm an AI Engineer with 4+ years in AI/ML, generative AI, NLP, RAG and agentic systems. At Global Technology Solutions I have shipped 5+ multi-agent solutions with LangGraph and Google ADK, connected to enterprise data and tools through MCP and the A2A protocol, and built LLM evaluation workflows for RAG and agent applications.",
+    "Before that I built RAG chatbots on AWS Bedrock and Google Vertex AI, including a vector store on Amazon S3 that cut vector database costs by 90%. Earlier, as a Data Scientist at Mphasis, I built classification, regression and forecasting models, ETL pipelines and Power BI dashboards.",
+    "The projects below cover document intelligence and RAG, agentic data analysis, MCP integrations, agent evaluation, MLOps, forecasting and fraud detection."
   ],
   "highlights": [
     {
       "label": "Years in AI/ML",
-      "value": "3+"
+      "value": "4+"
     },
     {
       "label": "Featured Projects",
-      "value": "9"
+      "value": "13"
     },
     {
       "label": "Technologies",
       "value": "35+"
     }
   ],
-  "currentFocus": "Data Scientist – AI"
+  "currentFocus": "AI Engineer"
 }

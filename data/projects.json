@@ -1,9 +1,96 @@
 {
   "heading": "$ ls ~/projects",
-  "intro": "Nine repositories from Vamsee's GitHub account, covering ML operations, forecasting, fraud detection, security and data engineering. Where a project is based on someone else's open-source work, its card credits the original author.",
+  "intro": "Thirteen repositories from Vamsee's GitHub account: document intelligence and RAG, agentic data analysis, MCP integrations and agent evaluation, followed by ML operations, forecasting, fraud detection, security and data engineering. Where a project is based on someone else's open-source work, its card credits the original author.",
   "githubProfile": "https://github.com/vamsee9201",
   "repoCount": 69,
   "projects": [
+    {
+      "name": "hybrid-rag-system",
+      "title": "Hybrid RAG Evaluation",
+      "category": "Document intelligence",
+      "summary": "A deployed knowledge assistant over 500 U.S. government publications that runs one question through lexical (BM25), semantic (Vertex AI embeddings) and hybrid (reciprocal-rank fusion) retrieval, then answers with Gemini using document and page citations. Exact vector search over 109,226 embeddings with no managed vector database.",
+      "result": "Measured on 100 questions: hybrid reached 70.0% passage recall; BM25 had the best judged answer score (0.637).",
+      "image": "assets/img/projects/hybrid-rag-system.webp",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Vertex AI",
+        "Gemini",
+        "SQLite FTS5",
+        "React",
+        "Cloud Run"
+      ],
+      "featured": true,
+      "githubUrl": "https://github.com/vamsee9201/hybrid-rag-system",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://govlens-265050340558.us-central1.run.app"
+        }
+      ]
+    },
+    {
+      "name": "data-science-adk-agent",
+      "title": "Data Science AI Agent",
+      "category": "Agentic AI",
+      "summary": "A conversational data-analysis workspace built with Google ADK and Gemini on Vertex AI. Upload a CSV and ask in plain English: the agent plans, calls curated profiling, statistics, charting, cleaning and modelling tools, and explains results computed in deterministic Python.",
+      "result": "Compares baseline models against a dummy baseline and reports accuracy, macro-F1 and ROC-AUC.",
+      "image": "assets/img/projects/data-science-adk-agent.webp",
+      "technologies": [
+        "Google ADK",
+        "Gemini",
+        "FastAPI",
+        "pandas",
+        "scikit-learn",
+        "Cloud Run"
+      ],
+      "githubUrl": "https://github.com/vamsee9201/data-science-adk-agent",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://data-science-ai-agent-265050340558.us-central1.run.app/"
+        }
+      ]
+    },
+    {
+      "name": "enterprise-mcp-integration",
+      "title": "Enterprise MCP Integration",
+      "category": "MCP",
+      "summary": "Natural-language access to an enterprise SaaS portal. An authenticated MCP server exposes 33 typed tools for timesheets, leave, tasks and support tickets, and agents act within each user's permissions; the web app and the tools share the same business services and audit log.",
+      "result": "33 MCP tools over Streamable HTTP, with idempotent creation and role-based approvals.",
+      "image": "assets/img/projects/enterprise-mcp-integration.webp",
+      "technologies": [
+        "Python",
+        "FastMCP",
+        "Google ADK",
+        "Next.js",
+        "Firestore"
+      ],
+      "githubUrl": "https://github.com/vamsee9201/enterprise-mcp-integration",
+      "links": []
+    },
+    {
+      "name": "deepeval-agent-evals",
+      "title": "Agent Evals with DeepEval",
+      "category": "LLM evaluation",
+      "summary": "End-to-end evaluation of a tool-using, multi-turn travel agent built with Google ADK, graded with DeepEval's conversational and agent metrics, including a scenario that checks the agent admits when nothing fits the budget instead of inventing an answer.",
+      "result": "35 of 35 metric checks passed: 5 scenarios × 7 metrics on Gemini 2.5 Flash.",
+      "image": "assets/img/projects/deepeval-agent-evals.webp",
+      "technologies": [
+        "Google ADK",
+        "DeepEval",
+        "Gemini",
+        "Vertex AI",
+        "Python"
+      ],
+      "githubUrl": "https://github.com/vamsee9201/deepeval-agent-evals",
+      "links": [
+        {
+          "label": "Dashboard",
+          "url": "https://vamsee9201.github.io/deepeval-agent-evals/"
+        }
+      ]
+    },
     {
       "name": "driftguard",
       "title": "driftguard",
@@ -12,8 +99,13 @@
       "result": "Reported in the repo: held-out MAE down 44.6% after automatic retraining.",
       "image": "assets/img/projects/driftguard.webp",
       "imageAlt": "Illustration of a drifting distribution above a loop of gauge, model and wrench",
-      "technologies": ["Python", "MLflow", "FastAPI", "Docker", "PSI drift"],
-      "featured": true,
+      "technologies": [
+        "Python",
+        "MLflow",
+        "FastAPI",
+        "Docker",
+        "PSI drift"
+      ],
       "githubUrl": "https://github.com/vamsee9201/driftguard",
       "links": []
     },
@@ -25,7 +117,13 @@
       "result": "Reported: gradient boosting MAE 42.7 against 55.7 for a seasonal baseline.",
       "image": "assets/img/projects/surecast.webp",
       "imageAlt": "Illustration of a forecast line with a widening shaded prediction interval",
-      "technologies": ["Python", "scikit-learn", "SHAP", "Streamlit", "Conformal prediction"],
+      "technologies": [
+        "Python",
+        "scikit-learn",
+        "SHAP",
+        "Streamlit",
+        "Conformal prediction"
+      ],
       "githubUrl": "https://github.com/vamsee9201/surecast",
       "links": []
     },
@@ -37,7 +135,13 @@
       "result": "Three selectable models and low, medium and high risk tiers.",
       "image": "assets/img/projects/creditcardfrauddetection-mlops.webp",
       "imageAlt": "Illustration of a credit card under a magnifying glass beside a shipping container and a dashboard",
-      "technologies": ["Python", "Flask", "XGBoost", "Docker", "LangChain"],
+      "technologies": [
+        "Python",
+        "Flask",
+        "XGBoost",
+        "Docker",
+        "LangChain"
+      ],
       "githubUrl": "https://github.com/vamsee9201/creditcardfrauddetection-mlops",
       "links": []
     },
@@ -49,7 +153,12 @@
       "result": "Runs fully offline; the demo uses scikit-learn's bundled Iris data.",
       "image": "assets/img/projects/modelcard.webp",
       "imageAlt": "Illustration of a model feeding an arrow into a card with feature-importance bars",
-      "technologies": ["Python", "scikit-learn", "CLI", "uv"],
+      "technologies": [
+        "Python",
+        "scikit-learn",
+        "CLI",
+        "uv"
+      ],
       "githubUrl": "https://github.com/vamsee9201/modelcard",
       "links": []
     },
@@ -62,7 +171,11 @@
       "credit": "Originally developed for CSE 891 Data Mining at Michigan State University by Baylee Adams and Kyle Shope, per the repo README.",
       "image": "assets/img/projects/fraud-detection-in-python.webp",
       "imageAlt": "Illustration of a decision tree with one leaf under a magnifying glass beside a stack of transaction slips",
-      "technologies": ["Python", "Jupyter", "pandas"],
+      "technologies": [
+        "Python",
+        "Jupyter",
+        "pandas"
+      ],
       "githubUrl": "https://github.com/vamsee9201/fraud-detection-in-python",
       "links": []
     },
@@ -76,7 +189,11 @@
       "creditUrl": "https://github.com/mohammadreza-mohammadi94/Text-Analysis-Using-NLP-Streamlit",
       "image": "assets/img/projects/text-analysis-using-nlp-streamlit.webp",
       "imageAlt": "Illustration of a page with highlighted words, a sentiment bubble and a word cloud",
-      "technologies": ["Python", "Streamlit", "NLP"],
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "NLP"
+      ],
       "githubUrl": "https://github.com/vamsee9201/text-analysis-using-nlp-streamlit",
       "links": []
     },
@@ -90,7 +207,13 @@
       "creditUrl": "https://github.com/zhadyz/AI_SOC",
       "image": "assets/img/projects/ai_soc.webp",
       "imageAlt": "Illustration of a shield containing a network graph with one flagged node",
-      "technologies": ["Python", "FastAPI", "XGBoost", "Ollama", "Docker"],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "XGBoost",
+        "Ollama",
+        "Docker"
+      ],
       "githubUrl": "https://github.com/vamsee9201/ai_soc",
       "links": []
     },
@@ -102,7 +225,12 @@
       "result": "Interactive and command-line modes.",
       "image": "assets/img/projects/infohunter.webp",
       "imageAlt": "Illustration of a magnifying glass over a network of profile cards, a globe and an envelope",
-      "technologies": ["Python", "OSINT", "CLI", "Streamlit"],
+      "technologies": [
+        "Python",
+        "OSINT",
+        "CLI",
+        "Streamlit"
+      ],
       "githubUrl": "https://github.com/vamsee9201/infohunter",
       "links": []
     },
@@ -116,7 +244,13 @@
       "creditUrl": "https://github.com/san089/goodreads_etl_pipeline",
       "image": "assets/img/projects/goodreads_etl_pipeline.webp",
       "imageAlt": "Illustration of books flowing through cloud storage, a processing engine and a scheduler into a warehouse",
-      "technologies": ["Python", "Spark", "Airflow", "S3", "Redshift"],
+      "technologies": [
+        "Python",
+        "Spark",
+        "Airflow",
+        "S3",
+        "Redshift"
+      ],
       "githubUrl": "https://github.com/vamsee9201/goodreads_etl_pipeline",
       "links": []
     }

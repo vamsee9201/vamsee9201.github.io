@@ -2,75 +2,122 @@
   "heading": "$ ls -la skills/",
   "categories": [
     {
-      "name": "languages",
+      "name": "programming & data",
       "permissions": "drwxr-xr-x",
       "items": [
         "Python",
         "SQL",
         "R",
-        "Go",
-        "TypeScript"
+        "Statistics",
+        "Pandas",
+        "NumPy",
+        "SciPy"
       ]
     },
     {
-      "name": "agents & llms",
+      "name": "ai / ml",
       "permissions": "drwxr-xr-x",
       "items": [
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "Generative AI",
+        "LLMs",
+        "Transformers",
+        "Classification",
+        "Regression",
+        "Clustering",
+        "Predictive Modeling",
+        "Time-Series Forecasting",
+        "Feature Engineering",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "name": "generative & agentic ai",
+      "permissions": "drwxr-xr-x",
+      "items": [
+        "RAG",
+        "AI Agents",
+        "Prompt Engineering",
+        "LangChain",
+        "LlamaIndex",
         "LangGraph",
         "Google ADK",
-        "CrewAI",
-        "LangChain",
-        "MCP",
+        "OpenAI API",
+        "Hugging Face",
         "A2A",
-        "Claude Agent SDK",
-        "DeepEval"
+        "MCP",
+        "Tool Calling",
+        "Fine-Tuning",
+        "LLM Evaluation"
       ]
     },
     {
-      "name": "rag & retrieval",
+      "name": "rag & search",
       "permissions": "drwxr-xr-x",
       "items": [
+        "Embeddings",
+        "Semantic Search",
+        "Vector Databases",
         "FAISS",
-        "Chroma",
-        "BM25",
-        "Hybrid retrieval",
-        "OpenSearch Serverless"
-      ]
-    },
-    {
-      "name": "ml & mlops",
-      "permissions": "drwxr-xr-x",
-      "items": [
-        "scikit-learn",
-        "XGBoost",
-        "PyTorch",
-        "MLflow",
-        "SHAP",
-        "QLoRA"
+        "Pinecone",
+        "ChromaDB",
+        "Chunking",
+        "Metadata Filtering",
+        "Hybrid Search",
+        "Reranking",
+        "SQL-Based Retrieval"
       ]
     },
     {
       "name": "cloud & data",
       "permissions": "drwxr-xr-x",
       "items": [
+        "AWS",
         "AWS Bedrock",
+        "S3",
+        "Google Cloud",
         "Vertex AI",
         "BigQuery",
-        "Cloud Run",
         "Databricks",
-        "PySpark"
+        "Spark",
+        "ETL",
+        "PostgreSQL",
+        "MongoDB"
       ]
     },
     {
-      "name": "tools",
+      "name": "ml engineering & apis",
       "permissions": "drwxr-xr-x",
       "items": [
-        "Claude Code",
-        "Cursor",
-        "Git",
-        "CI/CD",
+        "MLflow",
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "FastAPI",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "analytics & visualization",
+      "permissions": "drwxr-xr-x",
+      "items": [
+        "Power BI",
+        "Tableau",
+        "DAX",
+        "Power Query",
+        "Matplotlib",
+        "Seaborn"
+      ]
+    },
+    {
+      "name": "devops & tools",
+      "permissions": "drwxr-xr-x",
+      "items": [
         "Docker",
-        "Kubernetes"
+        "Git",
+        "GitHub"
       ]
     }
   ],
