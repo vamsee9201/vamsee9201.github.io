@@ -1,96 +1,9 @@
 {
   "heading": "$ ls ~/projects",
-  "intro": "Thirteen repositories from Vamsee's GitHub account: document intelligence and RAG, agentic data analysis, MCP integrations and agent evaluation, followed by ML operations, forecasting, fraud detection, security and data engineering. Where a project is based on someone else's open-source work, its card credits the original author.",
+  "intro": "Nine repositories from Vamsee's GitHub account, covering ML operations, forecasting, fraud detection, NLP, security and data engineering. Where a project is based on someone else's open-source work, its card credits the original author.",
   "githubProfile": "https://github.com/vamsee9201",
   "repoCount": 69,
   "projects": [
-    {
-      "name": "hybrid-rag-system",
-      "title": "Hybrid RAG Evaluation",
-      "category": "Document intelligence",
-      "summary": "A deployed knowledge assistant over 500 U.S. government publications that runs one question through lexical (BM25), semantic (Vertex AI embeddings) and hybrid (reciprocal-rank fusion) retrieval, then answers with Gemini using document and page citations. Exact vector search over 109,226 embeddings with no managed vector database.",
-      "result": "Measured on 100 questions: hybrid reached 70.0% passage recall; BM25 had the best judged answer score (0.637).",
-      "image": "assets/img/projects/hybrid-rag-system.webp",
-      "technologies": [
-        "Python",
-        "FastAPI",
-        "Vertex AI",
-        "Gemini",
-        "SQLite FTS5",
-        "React",
-        "Cloud Run"
-      ],
-      "featured": true,
-      "githubUrl": "https://github.com/vamsee9201/hybrid-rag-system",
-      "links": [
-        {
-          "label": "Live demo",
-          "url": "https://govlens-265050340558.us-central1.run.app"
-        }
-      ]
-    },
-    {
-      "name": "data-science-adk-agent",
-      "title": "Data Science AI Agent",
-      "category": "Agentic AI",
-      "summary": "A conversational data-analysis workspace built with Google ADK and Gemini on Vertex AI. Upload a CSV and ask in plain English: the agent plans, calls curated profiling, statistics, charting, cleaning and modelling tools, and explains results computed in deterministic Python.",
-      "result": "Compares baseline models against a dummy baseline and reports accuracy, macro-F1 and ROC-AUC.",
-      "image": "assets/img/projects/data-science-adk-agent.webp",
-      "technologies": [
-        "Google ADK",
-        "Gemini",
-        "FastAPI",
-        "pandas",
-        "scikit-learn",
-        "Cloud Run"
-      ],
-      "githubUrl": "https://github.com/vamsee9201/data-science-adk-agent",
-      "links": [
-        {
-          "label": "Live demo",
-          "url": "https://data-science-ai-agent-265050340558.us-central1.run.app/"
-        }
-      ]
-    },
-    {
-      "name": "enterprise-mcp-integration",
-      "title": "Enterprise MCP Integration",
-      "category": "MCP",
-      "summary": "Natural-language access to an enterprise SaaS portal. An authenticated MCP server exposes 33 typed tools for timesheets, leave, tasks and support tickets, and agents act within each user's permissions; the web app and the tools share the same business services and audit log.",
-      "result": "33 MCP tools over Streamable HTTP, with idempotent creation and role-based approvals.",
-      "image": "assets/img/projects/enterprise-mcp-integration.webp",
-      "technologies": [
-        "Python",
-        "FastMCP",
-        "Google ADK",
-        "Next.js",
-        "Firestore"
-      ],
-      "githubUrl": "https://github.com/vamsee9201/enterprise-mcp-integration",
-      "links": []
-    },
-    {
-      "name": "deepeval-agent-evals",
-      "title": "Agent Evals with DeepEval",
-      "category": "LLM evaluation",
-      "summary": "End-to-end evaluation of a tool-using, multi-turn travel agent built with Google ADK, graded with DeepEval's conversational and agent metrics, including a scenario that checks the agent admits when nothing fits the budget instead of inventing an answer.",
-      "result": "35 of 35 metric checks passed: 5 scenarios × 7 metrics on Gemini 2.5 Flash.",
-      "image": "assets/img/projects/deepeval-agent-evals.webp",
-      "technologies": [
-        "Google ADK",
-        "DeepEval",
-        "Gemini",
-        "Vertex AI",
-        "Python"
-      ],
-      "githubUrl": "https://github.com/vamsee9201/deepeval-agent-evals",
-      "links": [
-        {
-          "label": "Dashboard",
-          "url": "https://vamsee9201.github.io/deepeval-agent-evals/"
-        }
-      ]
-    },
     {
       "name": "driftguard",
       "title": "driftguard",
@@ -107,7 +20,8 @@
         "PSI drift"
       ],
       "githubUrl": "https://github.com/vamsee9201/driftguard",
-      "links": []
+      "links": [],
+      "featured": true
     },
     {
       "name": "surecast",
